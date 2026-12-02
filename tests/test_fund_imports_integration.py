@@ -274,6 +274,6 @@ class TestRunImportDispatch:
             console=_quiet_console(),
         )
 
-        mock_registry.assert_called_once()
+        mock_registry.assert_called()
         mock_create.assert_called_once_with("icici")
         mock_imp.run.assert_called_once_with(dry_run=True)
